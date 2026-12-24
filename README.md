@@ -41,7 +41,7 @@ The Mac file joins a release some time after the Windows one. If it is not there
 
 **On Windows,** a blue notice may appear because the installer does not have a verified publisher signature yet. Choose **More info**, then **Run anyway**.
 
-**On a Mac,** drag the app into Applications and open it. If your Mac says the app cannot be checked, close the message, open **System Settings**, then **Privacy & Security**, and choose **Open Anyway** beside Upskill Studio. You only do this once.
+**On a Mac,** open the file, drag the app into Applications and open it from there. The app is signed and has been checked by Apple. The first time, your Mac asks whether to open an app from the internet. Choose **Open**.
 
 Download the app only from this page or from [codesculpt.ca](https://codesculpt.ca/upskill-studio/).
 
