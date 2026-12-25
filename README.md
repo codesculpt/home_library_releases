@@ -16,7 +16,7 @@
 
 ![The Today page, with a 30 minute plan for the day. The details shown are sample data.](images/today.webp)
 
-Upskill Studio is a desktop app for Windows and Mac. Tell it your goal and it builds a learning path from the books on your computer, plans what to do today, and checks that you have really learned it.
+Upskill Studio is a desktop app for Windows, Mac and Linux. Tell it your goal and it builds a learning path from the books on your computer, plans what to do today, and checks that you have really learned it.
 
 ## What it does
 
@@ -36,12 +36,17 @@ Open the [newest release](https://github.com/codesculpt/home_library_releases/re
 | --- | --- |
 | Windows 10 or 11 | The file ending in `setup.exe` |
 | Mac with macOS 11 or later, Apple silicon or Intel | The file ending in `.dmg` |
+| Linux, 64-bit Intel or AMD | The file ending in `.AppImage`, which runs on almost any Linux |
+| Ubuntu, Debian or Linux Mint | The file ending in `.deb`, if you prefer an installed package |
+| Fedora or openSUSE | The file ending in `.rpm` |
 
-The Mac file joins a release some time after the Windows one. If it is not there yet, take it from the release before. The app updates itself from then on.
+The Mac and Linux files join a release some time after the Windows one. If it is not there yet, take it from the release before. The app updates itself from then on.
 
 **On Windows,** a blue notice may appear because the installer does not have a verified publisher signature yet. Choose **More info**, then **Run anyway**.
 
 **On a Mac,** open the file, drag the app into Applications and open it from there. The app is signed and has been checked by Apple. The first time, your Mac asks whether to open an app from the internet. Choose **Open**.
+
+**On Linux,** make the AppImage executable, then open it: right-click the file, open Properties and allow it to run as a program, or run `chmod +x` on it in a terminal. The AppImage updates itself from inside the app. The `.deb` and `.rpm` are updated by downloading the newer file.
 
 Download the app only from this page or from [codesculpt.ca](https://codesculpt.ca/upskill-studio/).
 
