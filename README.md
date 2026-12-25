@@ -4,7 +4,7 @@
 
 <h1 align="center">Upskill Studio</h1>
 
-<p align="center">Learn a new skill, or change careers, from the books you already own.</p>
+<p align="center">Learn a new skill, or change careers, with your own books and the best books and videos online.</p>
 
 <p align="center">
   <a href="https://github.com/codesculpt/home_library_releases/releases/latest"><strong>Download the newest version</strong></a>
@@ -16,12 +16,12 @@
 
 ![The Today page, with a 30 minute plan for the day. The details shown are sample data.](images/today.webp)
 
-Upskill Studio is a desktop app for Windows, Mac and Linux. Tell it your goal and it builds a learning path from the books on your computer, plans what to do today, and checks that you have really learned it.
+Upskill Studio is a desktop app for Windows, Mac and Linux. Tell it your goal and it lays out a learning path, fills each step from the books on your computer, and finds the best free and paid books and how-to videos online for whatever is missing. It plans what to do today, checks that you have really learned it, and helps you find work that fits.
 
 ## What it does
 
 - **Reading that feels like a real book.** PDF, EPUB, Word and text files open as warm paper pages. Choose the paper, the text size and the light.
-- **Learning paths from your own books.** Each step points to the chapters worth reading.
+- **Learning paths toward a goal.** Each step points to the chapters worth reading in your own books, with the best books and how-to videos found online for the gaps.
 - **Practice.** Quizzes, review cards, assignments and code you can run inside the app.
 - **Mentor.** Ask about what you are reading. It can run on a free AI on your own computer.
 - **Career and Jobs.** See what a role asks for, close the gaps, and watch for new postings that fit you.
