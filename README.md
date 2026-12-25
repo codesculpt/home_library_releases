@@ -22,9 +22,9 @@ Upskill Studio is a desktop app for Windows, Mac and Linux. Tell it your goal an
 
 - **Reading that feels like a real book.** PDF, EPUB, Word and text files open as warm paper pages. Choose the paper, the text size and the light.
 - **Learning paths toward a goal.** Each step points to the chapters worth reading in your own books, with the best books and how-to videos found online for the gaps.
-- **Practice.** Quizzes, review cards, assignments and code you can run inside the app.
+- **Practice.** Quizzes, review cards, assignments and code you can run inside the app. Python and JavaScript need nothing installed. R, Java, C, C++ and other languages run with the copy on your computer.
 - **Mentor.** Ask about what you are reading. It can run on a free AI on your own computer.
-- **Career and Jobs.** See what a role asks for, close the gaps, and watch for new postings that fit you.
+- **Career and Jobs.** See what a role asks for, compare it with one of your saved résumés, close the gaps, and watch for new postings that fit you.
 
 ![An open book, with two paper pages side by side](images/reader.webp)
 
