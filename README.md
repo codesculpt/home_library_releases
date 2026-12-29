@@ -42,7 +42,7 @@ Open the [newest release](https://github.com/codesculpt/home_library_releases/re
 
 The Mac and Linux files join a release some time after the Windows one. If it is not there yet, take it from the release before. The app updates itself from then on.
 
-**On Windows,** a blue notice may appear because the installer does not have a verified publisher signature yet. Choose **More info**, then **Run anyway**.
+**On Windows,** the installer is signed by CODESCULPT from version 1.0.23. The signature is new, so Windows may still show a blue notice for a while. If it does, check that the publisher reads CODESCULPT, then choose **More info**, then **Run anyway**.
 
 **On a Mac,** open the file, drag the app into Applications and open it from there. The app is signed and has been checked by Apple. The first time, your Mac asks whether to open an app from the internet. Choose **Open**.
 
